@@ -1,0 +1,10 @@
+[
+  {"flight": "SA101", "airline": "Sample Air", "from": "CMB", "to": "DXB", "departs": "10:00", "arrives": "13:05", "stops": 0, "price_usd": 385},
+  {"flight": "DJ220", "airline": "Demo Jet", "from": "CMB", "to": "DXB", "departs": "02:40", "arrives": "09:30", "stops": 1, "price_usd": 290},
+  {"flight": "TW310", "airline": "Test Wings", "from": "CMB", "to": "DXB", "departs": "18:15", "arrives": "21:20", "stops": 0, "price_usd": 460},
+  {"flight": "SA102", "airline": "Sample Air", "from": "DXB", "to": "CMB", "departs": "14:30", "arrives": "20:20", "stops": 0, "price_usd": 370},
+  {"flight": "DJ221", "airline": "Demo Jet", "from": "DXB", "to": "CMB", "departs": "11:00", "arrives": "21:10", "stops": 1, "price_usd": 275},
+  {"flight": "SA301", "airline": "Sample Air", "from": "CMB", "to": "SIN", "departs": "00:50", "arrives": "07:20", "stops": 0, "price_usd": 310},
+  {"flight": "TW415", "airline": "Test Wings", "from": "CMB", "to": "SIN", "departs": "09:10", "arrives": "19:45", "stops": 1, "price_usd": 215},
+  {"flight": "SA302", "airline": "Sample Air", "from": "SIN", "to": "CMB", "departs": "22:30", "arrives": "23:55", "stops": 0, "price_usd": 305}
+]
